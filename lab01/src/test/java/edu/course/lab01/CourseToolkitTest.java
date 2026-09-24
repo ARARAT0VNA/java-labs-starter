@@ -15,6 +15,11 @@ class CourseToolkitTest {
     }
 
     @Test
+    void returnsTrueForZero() {
+        assertTrue(CourseToolkit.isEven(0));
+    }
+
+    @Test
     void returnsFalseForOddNumber() {
         boolean result = CourseToolkit.isEven(7);
 
